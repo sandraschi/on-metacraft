@@ -19,3 +19,7 @@ Thumbs.db
 # Built reader site (reproducible: just build)
 site/
 .cache/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
