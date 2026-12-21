@@ -1,7 +1,7 @@
 # On Hypercraft - the reimplementation cost collapse
 
 Volume 1 of 2 (renamed from On MetaCraft, Sandra 2026-12-21). MetaCraft remains the name of the
-foundry concept in chapter IX. Volume 2, On Hypermaking, carries the collapse into physical
+foundry concept in chapter IX. Volume 2, On Hyperhands, carries the collapse into physical
 making; this volume will close with a handover chapter. Slug, folder and repo stay
 `on-metacraft` for now.
 
