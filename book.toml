@@ -1,7 +1,7 @@
 # bookkit configuration - see D:\Dev\repos\bookkit\README.md
 [book]
 slug = "on-metacraft"
-title = "On MetaCraft"
+title = "On Hypercraft"
 subtitle = "The Reimplementation Cost Collapse"
 author = "Sandra Schipal"
 identifier = "urn:uuid:83fae439-7a5a-48e3-937e-d537ed4c18dc"
