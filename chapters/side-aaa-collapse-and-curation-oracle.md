@@ -81,7 +81,7 @@ The value of an MMO or a multiplayer title was never the netcode or the polygon 
 
 ## 5. Meta-Meta-Meta: The Turing Oracles and the Cosmic Game
 
-Turing imagined his machine in 1936 as a lonely clerk with a tape. By Section 9 of *Systems of Logic Based on Ordinals* (1939), he already saw the limitation: the clerk gets stuck in its own formal system. To escape the Gödelian loop, the clerk needs an **oracle**—an external entity outside the machine that supplies truths the machine cannot prove itself.
+Turing imagined his machine in 1936 as a lonely clerk with a tape. By Section 9 of *Systems of Logic Based on Ordinals* (1939), he already saw the limitation: the clerk gets stuck in its own formal system. To escape the Gödelian loop, the clerk needs an **oracle** - an external entity outside the machine that supplies truths the machine cannot prove itself.
 
 In GameCraft, the human and the engine trade oracle roles:
 1. First, the human acts as the oracle: positing a design brief.
@@ -109,7 +109,7 @@ In the first kōan of *The Gateless Gate* (*Wumenguan*), a monk asks Jōshū whe
 
 As Douglas Hofstadter observed in *Gödel, Escher, Bach*, *Mu* is not a negative value inside the formal system. *Mu* means: **unask the question.** The question itself is built upon a false duality.
 
-The panic of the post-keystroke world comes from assuming that making things was only valuable because it was painful—that the 500-person slog and the \$200 million budget gave the game its right to exist. When the labor cost collapses to zero, the transactional delusion collapses with it. 
+The panic of the post-keystroke world comes from assuming that making things was only valuable because it was painful - that the 500-person slog and the \$200 million budget gave the game its right to exist. When the labor cost collapses to zero, the transactional delusion collapses with it. 
 
 *Mu* is strangely comforting because it dissolves the binary:
 1. **From Labor to Play (Līlā):** When production cost is zero, creation ceases to be an extraction mechanism or an accounting moat. It returns to what play was before capitalism organized it: the spontaneous joy of form arising out of emptiness.
